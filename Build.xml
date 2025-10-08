@@ -1,0 +1,9 @@
+<Build xmlns="http://wisetechglobal.com/DevTools/Build.xsd" MSBuild="17">
+    <Solutions>
+        <Solution Filename="wcgtest.sln">
+    </Solutions>
+
+    <PreBuild>
+        <Command>setup.cmd></Command>
+    </PreBuild>
+</Build>
